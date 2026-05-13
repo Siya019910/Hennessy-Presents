@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hennessy Puffer Season | Liquid Gold Menu</title>
+    
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --gold-primary: #d4af37;
+            --gold-light: #fcf6ba;
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(212, 175, 55, 0.2);
+            --puffer-black: #0a0a0a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--puffer-black);
+            background-image: radial-gradient(circle at top right, #1a1a1a, #000);
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            /* Adaptive padding: smaller on mobile, larger on desktop */
+            padding: clamp(20px, 5vw, 60px) 15px;
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: clamp(30px, 8vw, 60px);
+        }
+
+        .brand-title {
+            font-family: 'Great Vibes', cursive;
+            /* Fluid font size: Min 2.5rem, scales with width, Max 4.5rem */
+            font-size: clamp(2.5rem, 10vw, 4.5rem);
+            font-weight: bold;
+            color: var(--gold-primary);
+            margin-bottom: 5px;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+            line-height: 1.1;
+        }
+
+        .sub-header {
+            text-transform: uppercase;
+            letter-spacing: clamp(2px, 1vw, 5px);
+            font-size: clamp(0.7rem, 2vw, 0.85rem);
+            color: #888;
+            font-weight: 800;
+        }
+
+        /* Improved Grid: Fits 1 column on mobile, 2 on tablet, 3+ on desktop */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cocktail-card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: clamp(20px, 5vw, 35px);
+            text-align: center;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .cocktail-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-light);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        .cocktail-name {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(2rem, 6vw, 2.8rem);
+            font-weight: bold;
+            color: var(--gold-primary);
+            margin: 10px 0;
+            display: block;
+            line-height: 1.2;
+        }
+
+        .flavor-profile {
+            font-style: italic;
+            color: var(--gold-light);
+            font-size: clamp(0.8rem, 2vw, 0.95rem);
+            margin-bottom: 20px;
+            display: block;
+            opacity: 0.9;
+        }
+
+        .ingredients-list {
+            list-style: none;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            color: #efefef;
+            text-align: left; /* Better readability on mobile */
+            display: inline-block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .ingredients-list li {
+            margin-bottom: 8px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-bottom: 6px;
+            position: relative;
+        }
+
+        .garnish-box {
+            font-style: italic;
+            font-size: 0.85rem;
+            color: #aaa;
+            padding-top: 15px;
+            border-top: 1px solid var(--glass-border);
+            margin-top: auto;
+        }
+
+        .garnish-box strong {
+            color: var(--gold-primary);
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* Specific fix for very small phones */
+        @media (max-width: 360px) {
+            .cocktail-card {
+                padding: 20px 15px;
+            }
+            .brand-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p class="sub-header">Hennessy Presents</p>
+        <h1 class="brand-title">Puffer Season</h1>
+        <p class="sub-header">The Liquid Gold Experience</p>
+    </header>
+
+    <main class="menu-grid">
+        
+        <article class="cocktail-card">
+            <div>
+                <span class="cocktail-name">Liquid Gold Royale</span>
+                <span class="flavor-profile">Elegant • Sparkling • Honey Citrus</span>
+                <ul class="ingredients-list">
+                    <li>50ml Hennessy VSOP</li>
+                    <li>15ml Honey Syrup</li>
+                    <li>10ml Fresh Lemon Juice</li>
+                    <li>MCC & Edible Gold Shimmer</li>
+                </ul>
+            </div>
+            <p class="garnish-box"><strong>Garnish</strong> Gold-dusted orange peel</p>
+        </article>
+
+        <article class="cocktail-card">
+            <div>
+                <span class="cocktail-name">Golden Ember</span>
+                <span class="flavor-profile">Smoky • Warm Spice • Deep Amber</span>
+                <ul class="ingredients-list">
+                    <li>60ml Hennessy</li>
+                    <li>15ml Rooibos Syrup</li>
+                    <li>2 Dashes Angostura Bitters</li>
+                    <li>Orange Peel Expression</li>
+                </ul>
+            </div>
+            <p class="garnish-box"><strong>Garnish</strong> Burnt cinnamon stick</p>
+        </article>
+
+        <article class="cocktail-card">
+            <div>
+                <span class="cocktail-name">Honey Luxe</span>
+                <span class="flavor-profile">Smooth • Ginger • Honeyed Citrus</span>
+                <ul class="ingredients-list">
+                    <li>50ml Hennessy</li>
+                    <li>20ml Honey Syrup</li>
+                    <li>15ml Lemon Juice</li>
+                    <li>Topped with Ginger Ale</li>
+                </ul>
+            </div>
+            <p class="garnish-box"><strong>Garnish</strong> Rosemary & ginger</p>
+        </article>
+
+        <article class="cocktail-card">
+            <div>
+                <span class="cocktail-name">Golden Hour Espresso</span>
+                <span class="flavor-profile">Bold • Velvety • Dark Cocoa</span>
+                <ul class="ingredients-list">
+                    <li>50ml Hennessy</li>
+                    <li>Fresh Espresso Shot</li>
+                    <li>10ml Coffee Liqueur</li>
+                    <li>Touch of Gold Syrup</li>
+                </ul>
+            </div>
+            <p class="garnish-box"><strong>Garnish</strong> Three luxury coffee beans</p>
+        </article>
+
+    </main>
+
+</body>
+</html>
